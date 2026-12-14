@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sampling Error in HUD's Scoring of Returns to Homelessness: A Data-Calibrated Monte Carlo Evaluation"
+authors:
+  - family-names: Barnett
+    given-names: Jenn
+    affiliation: "University of Northern Colorado"
+date-released: 2026-12-11
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Jennbarnett11/HUD-returns-sampling-error"
+keywords:
+  - homelessness
+  - HUD System Performance Measures
+  - Monte Carlo simulation
+  - beta-binomial
+  - size beta-binomial
+  - performance measurement
