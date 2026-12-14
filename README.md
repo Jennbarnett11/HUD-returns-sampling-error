@@ -1,4 +1,5 @@
 # Sampling Error in HUD's Scoring of Returns to Homelessness
+**DOI:** [10.5281/zenodo.25215606](https://doi.org/10.5281/zenodo.25215606)
 
 **A data-calibrated Monte Carlo evaluation**
 
