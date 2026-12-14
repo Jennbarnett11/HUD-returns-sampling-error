@@ -1,0 +1,10 @@
+Result,Main,All 7 years,FY2024 only,Mixture
+"False credit, HUD 6 or 12, all CoCs",31.8,32.8,31.9,32.1
+"False credit, z-test, all CoCs",5,5,5.1,5
+"z-test power, 2-point drop, smallest 25%",18.7,17.6,18.5,18.1
+"12-month accuracy, HUD",84,84.4,84.5,84.4
+"12-month accuracy, Model",83.8,84.9,84.6,83.9
+"24-month accuracy, HUD",88.6,88.2,87.6,82.2
+"24-month accuracy, Model",89.3,88.3,87.4,84.2
+"Deserve 3: awarded 3, HUD",82.2,85.5,85.4,86.6
+"Deserve 3: awarded 3, Model",76.6,77.4,81.7,79.6

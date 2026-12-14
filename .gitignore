@@ -1,0 +1,5 @@
+output/*.rds
+data/spm2_clean.csv
+.Rproj.user/
+.Rhistory
+.RData
